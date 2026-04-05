@@ -30,3 +30,6 @@ How to choose its value:
 - Usually it is in the range 10-500 ms (it highly depends on the song tempo)
 - Too high values can fail to detect pauses between song lines, so the time accuracy is lower
 - Too low values can split words into parts and give you too much manual work to align the segments
+- Try to make not too few vocal segments (bad for accuracy) and not too much
+- Ideally each lyrics line will match one vocal segment
+
