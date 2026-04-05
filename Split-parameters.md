@@ -27,6 +27,6 @@ The "Max silence gap" parameter indicates the time between vocal segments. It is
 <img width="400" src="https://github.com/user-attachments/assets/485da886-5ca4-415b-a6b4-4bdd90c2949a"/>
 
 How to choose its value:
-- Usually it is in the range 10-500 ms
+- Usually it is in the range 10-500 ms (it highly depends on the song tempo)
 - Too high values can fail to detect pauses between song lines, so the time accuracy is lower
 - Too low values can split words into parts and give you too much manual work to align the segments
