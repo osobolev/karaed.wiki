@@ -12,7 +12,7 @@ The "Silence threshold" parameter indicates the minimum considered voice volume.
 <img width="400" src="https://github.com/user-attachments/assets/be2d09e0-4baa-49a8-a27e-dcafad18c089"/>
 
 How to choose its value:
-- Usually it is in the range 0-5%
+- Usually it is in the range 0-5% (up to 15% for noisy songs)
 - Too low values can fail to detect pauses between song lines (especially in noisy parts)
 - Too high values can "eat" some vocal parts, so it's better to err on the low value
 
