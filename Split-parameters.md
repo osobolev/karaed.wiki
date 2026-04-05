@@ -17,3 +17,16 @@ How to choose its value:
 - Too high values can "eat" some vocal parts, so it's better to err on the low value
 
 ## Max silence gap
+
+The "Max silence gap" parameter indicates the time between vocal segments. It is applied after vocal segments are detected using the "Silence threshold" parameter - segments are either merged or split.
+
+- For example, here max silence gap is set so the phrase "I say" (detected as two segments by silence threshold) is merged into one segment:
+<img width="400" src="https://github.com/user-attachments/assets/0a273c07-8f6a-4982-9c48-3aefc708e1c1"/>
+
+- If you set it lower, the segments remain separate:
+<img width="400" src="https://github.com/user-attachments/assets/485da886-5ca4-415b-a6b4-4bdd90c2949a"/>
+
+How to choose its value:
+- Usually it is in the range 10-500 ms
+- Too high values can fail to detect pauses between song lines, so the time accuracy is lower
+- Too low values can split words into parts and give you too much manual work to align the segments
