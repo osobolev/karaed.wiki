@@ -18,7 +18,7 @@ How to choose its value:
 
 ## Max silence gap
 
-The "Max silence gap" parameter indicates the time between vocal segments. It is applied after vocal segments are detected using the "Silence threshold" parameter - segments are either merged or split.
+The "Max silence gap" parameter indicates the time between vocal segments. It is applied after vocal segments are detected using the "Silence threshold" parameter - segments are either merged or remain separate.
 
 - For example, here max silence gap is set so the phrase "I say" (detected as two segments by silence threshold) is merged into one segment:
 <img width="400" src="https://github.com/user-attachments/assets/0a273c07-8f6a-4982-9c48-3aefc708e1c1"/>
